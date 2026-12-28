@@ -167,3 +167,7 @@ src/components  Cards, seats, action and response controls
 sync            Emulator-based multiplayer test
 docs            Design spec and implementation plans
 ```
+
+## Licence
+
+© 2026 Erik Fazlla. [All rights reserved](LICENSE).
